@@ -1,6 +1,6 @@
 using System.Diagnostics.Metrics;
 
-namespace Database;
+namespace WeatherStation;
 public class User
 {
     public int Id { get; set; }
@@ -9,3 +9,5 @@ public class User
     public static int counter;
 
 }
+
+
